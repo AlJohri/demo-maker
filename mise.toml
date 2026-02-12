@@ -1,0 +1,4 @@
+[tools]
+"github:asciinema/asciinema" = "latest"
+"github:asciinema/agg" = "latest"
+"conda:pv" = "latest"
